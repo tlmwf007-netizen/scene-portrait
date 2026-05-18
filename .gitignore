@@ -36,6 +36,14 @@ yarn-error.log*
 # vercel
 .vercel
 
+# generated content
+.tasks/
+.beta-keys.json
+public/avatars/
+public/results/
+scripts/preset-prompts.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.usage/
